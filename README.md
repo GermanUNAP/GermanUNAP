@@ -99,7 +99,7 @@ Me interesa construir software que resuelva problemas reales, con una base técn
 <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=GermanUNAP&layout=compact&theme=tokyonight&hide_border=true&langs_count=8" alt="Lenguajes más usados" />
 
 <img src="https://streak-stats.demolab.com?user=GermanUNAP&theme=tokyonight&hide_border=true" alt="Racha de contribuciones" />
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=GermanUNAP&theme=tokyo-night&hide_border=true&area=true" alt="Gráfico de actividad" />
+<img width="100%" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=GermanUNAP&theme=tokyonight" alt="Resumen de contribuciones y actividad" />
 
 </div>
 
