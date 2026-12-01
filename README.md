@@ -19,7 +19,7 @@ Construyo productos web y móviles de punta a punta: entiendo el problema, dise�
 
 ## Sobre mí
 
-Soy **ingeniero de sistemas y desarrollador full stack**. Me muevo entre el producto y el código: entender el problema, diseñar una solución y construirla de punta a punta.
+Soy **egresado de ingeniería de sistemas y desarrollador full stack**. Me muevo entre el producto y el código: entender el problema, diseñar una solución y construirla de punta a punta.
 
 Actualmente desarrollo **En Camino**, un marketplace que conecta emprendedores y tiendas locales de Perú con nuevos clientes, y trabajo en proyectos para clientes en **Netsolutions Peru**.
 
